@@ -31,7 +31,7 @@
 | 44 | Tidligere MUS-jæger 🙈 | Postet 27/10, målt |
 | 45 | Agenten blev, da medarbejderen gik 🤖 (med grafik) | Postet 3/11, målt 10/11 (1.071 eksponeringer) |
 | 46 | Tre svar. Kun ét var rigtigt. ⚖️ (dilemma 2, ren tekst) | Postet 11/11 ([se opslaget](opslag/uge46-hr-kunde.md)). Måles 17/11 (efter 6 dage) |
-| 47 | C5 – Mit eget jobopslag (A9 udskudt) | Endelig, godkendt 19/11 ([se opslaget](opslag/uge47-mit-eget-jobopslag.md)) |
+| 47 | C5 – Mit eget jobopslag (A9 udskudt) | Postet ca. 19/11 ([se opslaget](opslag/uge47-mit-eget-jobopslag.md)), målt 30/11: 8.327 eksponeringer, 80 reaktioner, 31 profilvisninger |
 
 Resten af planen står i [opslagsoversigten](01-opslagsoversigt.md).
 
@@ -40,6 +40,7 @@ Resten af planen står i [opslagsoversigten](01-opslagsoversigt.md).
 - Opslag med en holdning, folk kan genkende sig selv i, giver flest kommentarer (Facade: 20). Fortællinger giver reaktioner, men få kommentarer.
 - Profilvisninger kommer mest fra opslag om Tine selv og hendes jobsøgning (Netflix-opslaget: 186). Forslag: et "sæson 4"-opslag om måneden.
 - Uge 45 (eneste opslag med grafik) nåede kun 1.071 og 33 % uden for netværket (normalt 65–79 %), men havde den højeste andel kommentarer (7). Ét datapunkt; derfor ren tekst i uge 46.
+- Uge 47 (sæson 4, jobsøgning): 8.327 eksponeringer, 75 % uden for netværket, 80 reaktioner, 31 profilvisninger. Bekræfter: opslag om Tine selv/jobsøgningen virker bedst (Netflix-rammen igen).
 - Tine skriver selv den første kommentar (fx kilden) og fastgør den.
 
 ## Faste opgaver
