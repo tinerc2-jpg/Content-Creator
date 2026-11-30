@@ -1,7 +1,25 @@
 # Uge 48 – Brandslukning eller brandvæsen? ⚖️ (F4, dilemma 3)
 
-**Søjle:** F (dilemmaer), dilemma 3 af 4 · **Format:** ren tekst · **Status:** udkast 1, postes tirsdag 1/12 kl. 8.30
+**Søjle:** F (dilemmaer), dilemma 3 af 4 · **Format:** ren tekst · **Status:** udkast 2, postes tirsdag 1/12 kl. 8.30
 **Tal:** intet (Tine har fravalgt tal i de seneste opslag; Gartner-indsigten er uden tal)
+
+## Udkast 2 (alsidighed og uforudsigelighed som noget positivt)
+
+> Det akutte eller det langsigtede? ⚖️
+>
+> Jeg elsker dage, der ikke går som planlagt. Det er også mit største dilemma.
+>
+> En typisk formiddag i HR: En leder vil gerne forfremme en af sine bedste. En medarbejder vil prøve kræfter med et nyt område. En ny lov skal forstås og gøres til noget, lederne kan bruge. Og en kandidat til en lederstilling skal testes inden frokost.
+>
+> Det er det, jeg trives med. Tempoet og at ingen dage er ens. Det giver energi, og man kan se forskellen med det samme.
+>
+> Men alsidigheden har en pris. Når det akutte fylder, ligger de store opgaver og venter. Bedre onboarding, en lederuddannelse og karriereveje, der får de dygtigste til at blive. Det er dem, der gør det nemmere, næste gang en leder vil forfremme, eller en ny lov kommer.
+>
+> Jeg har lært to ting. Det langsigtede skal have en fast plads i kalenderen, ligesom et møde med direktøren. Og lederne kan klare mere selv, når de har fået redskaberne til det.
+>
+> De uforudsigelige dage giver mig energi. Det langsigtede er det, der bliver tilbage 💙
+>
+> #hr #ledelse #hrstrategi
 
 ## Udkast 1
 
