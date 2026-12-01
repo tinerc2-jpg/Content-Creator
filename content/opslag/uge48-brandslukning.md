@@ -11,7 +11,7 @@
 >
 > Om morgenen ringede en leder, der ville forfremme en af sine bedste. Bagefter kom en medarbejder, der ville prøve noget nyt. Så var der en ny lov, hvor jeg skulle finde ud af, hvad den betød for os, og forklare lederne, hvad de skulle til at gøre anderledes. Og inden frokost skulle en lederkandidat testes.
 >
-> Det er det, jeg trives med. Tempoet og at ingen dage er ens. Det giver energi, og man kan se forskellen med det samme.
+> Det er det, jeg trives med. Jeg får energi af tempoet og af, at ingen dage er ens. Og jeg kan se forskellen med det samme.
 >
 > Men alsidigheden har en pris. Når det akutte fylder, ligger de store opgaver og venter. Bedre onboarding, en lederuddannelse og karriereveje, der får de dygtigste til at blive. Det er dem, der gør det nemmere, næste gang en leder vil forfremme, eller en ny lov kommer.
 >
