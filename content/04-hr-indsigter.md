@@ -1,6 +1,6 @@
 # HR-indsigter – inspiration til content
 
-> Nøgletal fra de vigtigste HR-analyser, samlet 12. oktober 2026, opdateret 1. november 2026. Hver kilde har et link og forslag til, hvordan Tine kan bruge den.
+> Nøgletal fra de vigtigste HR-analyser, samlet 12. oktober 2026, opdateret 1. december 2026. Hver kilde har et link og forslag til, hvordan Tine kan bruge den.
 > Rapporterne er ikke kopieret ind, fordi mange kræver tilmelding, og repoet er offentligt. Tal markeret **(tjek)** kommer fra omtaler eller uddrag og skal tjekkes i selve rapporten, før de bruges i et opslag.
 
 ## De store temaer lige nu
@@ -48,6 +48,11 @@ Alle seks passer til Tines profil: data og hjerte, Career Playground, Great Conv
 - **Færre, differentierende kompetencer:** 67 % af CHRO'erne oplever højere krav til produktivitet, mens virksomhederne skærer i mellemledere og ansætter færre nyuddannede.
 - **Menneskeligt ansvar for AI:** Kun 24 % af ledergrupperne er enige om, hvem der har ansvaret for AI-agenter (297 CHRO'er, juli 2026).
 - Den fjerde prioritet fremgik ikke af de tilgængelige uddrag **(tjek)**.
+- **Nyt (november 2026):**
+  - 68 % af CHRO'erne siger, at mere end 10 % af deres ledere ikke er enige om strategien eller forandringerne (287 CHRO'er, juli 2026) **(tjek)**. [Gartner 16/11](https://www.gartner.com/en/newsroom/press-releases/2026-11-16-gartner-unveils-top-enterprise-risks-set-to-redefine-workforces-in-2027)
+  - 77 % af bestyrelsesmedlemmerne forventer, at AI giver produktivitet og besparelser, men kun 3 % af virksomhederne overgår deres sparemål via produktivitet **(tjek)**. [Gartner 26/10](https://www.gartner.com/en/newsroom/press-releases/2026-10-26-gartner-hr-research-finds-77-percent-of-board-members-expect-ai-to-deliver-productivity-and-cost-savings-yet-just-3-percent-of-organizations-exceed-cost-savings-goals-via-productivity)
+  - Gartner forudsiger, at 30 % af dem, der bliver erstattet af AI, bliver genansat inden 2029, hvis arbejdsstyrkeplanlægningen ikke laves om **(tjek)**. [Gartner 28/10](https://www.gartner.com/en/newsroom/press-releases/2026-10-28-gartner-predicts-30-percent-of-employees-replaced-by-ai-will-be-rehired-by-2029-if-organizations-dont-overhaul-workforce-planning)
+  - Under 35 % af medarbejderne har det godt alt i alt **(tjek)**. [Gartner 8/10](https://www.gartner.com/en/newsroom/press-releases/2026-10-8-gartner-hr-research-reveals-fewer-than-35-percent-of-employees-report-good-levels-of-overall-wellness)
 - **Til Tine:** Godt til dilemmaet "Det akutte versus det langsigtede" (uge 48) og til AI-opslaget (uge 45): hvem i ledelsen tager ansvaret?
 - Kilder: [Gartner 2027](https://www.gartner.com/en/newsroom/press-releases/2026-10-6-gartner-says-chros-top-priorities-for-2027-focus-on-meeting-ceos-expectations-while-minimizing-organizational-risk) · [Gartner HR-trends](https://www.gartner.com/en/human-resources/trends/top-priorities-for-hr-leaders) · [IT-Online](https://it-online.co.za/2026/10/12/four-priorities-for-chros-in-2027/)
 
@@ -97,6 +102,7 @@ Alle seks passer til Tines profil: data og hjerte, Career Playground, Great Conv
 - **Til Tine:** Et stærkt tal at sætte op mod hendes egne Peakon-resultater (gennemsnit 8,4 mod en benchmark på 7,7) og til opslag om lederen som den, der gør forskellen.
 - **Nyt (oktober 2026):** Engagementet i USA er faldet til 29 % i 3. kvartal 2026, det laveste siden 2011. Faldet er størst blandt hybride og hjemmearbejdende, og Gallup kan ikke påvise, at AI er årsagen. [CNBC](https://cnbc.com/2026/10/29/us-employee-engagement-gallup-poll.html)
 - **Nyt (oktober 2026):** 63 % af dem, der bruger AI, siger, at de arbejder hurtigere, men 31 % har fået flere opgaver af deres arbejdsgiver som følge af det. [Gallup](https://news.gallup.com/poll/714602/benefits-work-unevenly-distributed.aspx)
+- **Nyt (november 2026):** For første gang i Gallups målinger er der flere amerikanske medarbejdere, der kæmper, end der trives. Lederens støtte hænger stærkere sammen med engagement end noget andet **(tjek)**. [Gallup](https://www.gallup.com/workplace/716117/employee-engagement-below-30-first-time-years.aspx) · [Journal of Accountancy](https://www.journalofaccountancy.com/news/2026/nov/u-s-employee-engagement-falls-below-30-for-first-time-in-15-years/)
 - Kilder: [Gallup Danmark](https://www.gallup.com/workplace/705122/state-global-workplace-denmark-country-level-data.aspx) · [Gallup engagement](https://www.gallup.com/workplace/349484/employee-engagement.aspx)
 
 ### Mercer – Global Talent Trends 2026
@@ -109,6 +115,11 @@ Alle seks passer til Tines profil: data og hjerte, Career Playground, Great Conv
 ### G-P – World at Work Report 2026 (oktober 2026)
 - 58 % ville sige nej til et job, hvis arbejdsgiverens holdning til AI strider mod deres egen. 62 % overvejer at søge nyt job, mod 52 % året før **(tjek)**.
 - Kilde: [HR Tech Edge](https://hrtechedge.com/workforce-management/g-p-report-finds-ai-values-influence-talent-and-retention/)
+
+### Nyt i november 2026 (mindre kilder)
+- **Eagle Hill Consulting (30/11):** 57 % af 1.300+ amerikanske medarbejdere oplever udbrændthed. Næsten halvdelen af dem, der siger det til lederen, oplever, at der ikke sker noget **(tjek)**. [PR Newswire](https://www.prnewswire.com/news-releases/us-worker-burnout-climbs-to-57-percent-new-eagle-hill-consulting-research-finds-302952972.html)
+- **McLean & Company (17/11):** Karrieremuligheder er den vigtigste grund til at søge et job og takke ja. Manglende udvikling er den hyppigste grund til frivillig turnover **(tjek)**. [Newswire](https://www.newswire.ca/news-releases/employees-join-for-growth-but-may-leave-without-it-new-hiring-amp-exit-benchmark-reports-from-mclean-amp-company-804160960.html)
+- **SAP/HBR (sponsoreret, november):** Kun 18 % bruger jævnligt data om medarbejderne, når de træffer HR-beslutninger **(tjek, sponsoreret indhold)**. [HBR](https://hbr.org/sponsored/2026/11/from-workforce-intelligence-to-action)
 
 ### Microsoft – Work Trend Index 2026 (maj 2026)
 - Tema: "Agents, human agency, and the opportunity for every organization". Tallene skal hentes i selve rapporten **(tjek)**.
@@ -126,7 +137,7 @@ Alle seks passer til Tines profil: data og hjerte, Career Playground, Great Conv
 - Kilde: [WEF Future of Jobs](https://www.weforum.org/publications/the-future-of-jobs-report-2025/)
 
 ### Danske kilder
-- **Løngennemsigtighed:** Lovforslag L 68 blev fremsat 8. oktober 2026 og førstebehandlet 22. oktober. Reglerne træder efter planen i kraft 1. marts 2027, men loven er ikke vedtaget endnu, så indholdet kan stadig ændre sig. Arbejdsgivere skal oplyse startløn eller lønspænd før samtalen og må ikke spørge til tidligere løn. [Dansk Erhverv](https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/oktober/nye-regler-om-longennemsigtighed-udskydes-til-marts-2027/) · [DI](https://www.danskindustri.dk/vi-radgiver-dig/personale/nyhedsarkiver---personaleforhold/nyheder-personalejura/2026/10/virksomheder-far-mere-tid-til-at-forberede-sig-pa-longennemsigtighed/)
+- **Løngennemsigtighed:** Lovforslag L 68 blev fremsat 8. oktober 2026 og førstebehandlet 22. oktober. Reglerne træder efter planen i kraft 1. marts 2027, men loven er ikke vedtaget endnu (status 1. december 2026: intet fundet om vedtagelse), så indholdet kan stadig ændre sig. Arbejdsgivere skal oplyse startløn eller lønspænd før samtalen og må ikke spørge til tidligere løn. [Dansk Erhverv](https://www.danskerhverv.dk/presse-og-nyheder/nyheder/2026/oktober/nye-regler-om-longennemsigtighed-udskydes-til-marts-2027/) · [DI](https://www.danskindustri.dk/vi-radgiver-dig/personale/nyhedsarkiver---personaleforhold/nyheder-personalejura/2026/10/virksomheder-far-mere-tid-til-at-forberede-sig-pa-longennemsigtighed/)
 - **NFA (Det Nationale Forskningscenter for Arbejdsmiljø):** Den vigtigste danske kilde om stress og psykisk arbejdsmiljø. Brug den til B7 (mental sundhed) og F9 (stress-dilemmaet). [nfa.dk](https://nfa.dk)
 - **Ennova (Global Employee and Leadership Index):** Dansk benchmark for medarbejdertilfredshed. En udgave for 2026 er ikke fundet **(tjek)**.
 - **Også værd at følge:** DI og Dansk Erhverv (personalejura og arbejdsmarked) og Djøf og AKA (karriere og ledere).
@@ -140,9 +151,11 @@ Alle seks passer til Tines profil: data og hjerte, Career Playground, Great Conv
 | Uge 45 – AI i HR | Gallup (okt. 2026): 31 % af AI-brugerne har fået flere opgaver, ikke mere tid. Gartner: kun 24 % ved, hvem der har ansvaret for AI-agenter |
 | Uge 46 – Dilemma: Hvem er HR's kunde? | Brugt: Tines egen frivillige turnover (omkring 10 %). Korn Ferry fravalgt (måler fald siden 2024) |
 | Uge 47 – People analytics | Korn Ferry: 71 % går efter mavefornemmelsen, fordi der er for meget data |
-| Uge 48 – Dilemma: Det akutte versus det langsigtede | Gartner: HR er hurtig til processer, men ikke til værdi |
+| Uge 48 – Dilemma: Det akutte versus det langsigtede | Gartner: HR er hurtig til processer, men ikke til værdi. Nyt: 77 % af bestyrelserne forventer AI-besparelser, kun 3 % når dem **(tjek)** |
 | Uge 49 – Kandidatoplevelsen | Ballisager: kun hver femte giver skriftligt afslag efter en samtale **(tjek)** |
-| Career Playground (idébanken) | Randstad: 72 % af arbejdsgiverne kalder karrierestigen forældet |
+| Career Playground (idébanken) | Randstad: 72 % af arbejdsgiverne kalder karrierestigen forældet. McLean (nov.): manglende udvikling er den hyppigste grund til frivillig turnover **(tjek)** |
+| Dilemma: stress (F9) / mental sundhed (B7) | Eagle Hill (nov.): næsten halvdelen af de udbrændte, der siger det til lederen, oplever, at der ikke sker noget **(tjek)** |
+| Lederen gør forskellen (Great Conversations) | Gallup (nov.): lederens støtte hænger stærkere sammen med engagement end noget andet |
 | Løngennemsigtighed (foråret 2027) | L 68 fremsat 8/10; ikrafttræden 1. marts 2027; forbud mod at spørge til tidligere løn |
 
 **Regel for brug:** Ét tal pr. opslag, og altid med Tines egen erfaring ved siden af. Opslaget skal handle om hende, ikke om rapporten. Kilden nævnes i teksten eller i første kommentar.
