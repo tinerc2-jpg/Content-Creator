@@ -15,7 +15,7 @@
 >
 > Men der er en bagside. De store opgaver venter til i morgen. Bedre onboarding, en lederuddannelse og karriereveje, så folk kan se deres næste skridt. Når de er på plads, bliver de akutte opgaver nemmere at løse. Problemet er, at de ingen deadline har, og ingen ringer, når de bliver skubbet. Og i morgen er kalenderen fuld igen.
 >
-> Jeg har lært to ting. Det langsigtede skal have en fast plads i kalenderen, ligesom et møde med direktøren. Og lederne kan klare mere selv, når de har fået redskaberne til det.
+> Jeg har lært to ting. Det langsigtede skal i kalenderen med samme respekt som et møde med direktøren, og det bliver ikke flyttet for den første, der banker på. Og jo flere redskaber lederne får, jo mere kan de klare selv. Så bliver der tid til at bygge.
 >
 > De uforudsigelige dage giver mig energi. Det langsigtede er det, der bliver tilbage 💙
 >
