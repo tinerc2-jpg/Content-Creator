@@ -1,6 +1,6 @@
 # Uge 48 – Brandslukning eller brandvæsen? ⚖️ (F4, dilemma 3)
 
-**Søjle:** F (dilemmaer), dilemma 3 af 4 · **Format:** ren tekst · **Status:** ENDELIG, postes tirsdag 1/12 kl. 8.30
+**Søjle:** F (dilemmaer), dilemma 3 af 4 · **Format:** ren tekst · **Status:** ENDELIG, postes onsdag 2/12 om morgenen
 **Tal:** intet (Tine har fravalgt tal i de seneste opslag; Gartner-indsigten er uden tal)
 
 ## Udkast 2 (alsidighed og uforudsigelighed som noget positivt)
