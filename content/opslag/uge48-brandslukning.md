@@ -13,7 +13,7 @@
 >
 > Det er det, jeg trives med. Jeg får energi af tempoet og af, at ingen dage er ens. Og jeg kan se forskellen med det samme.
 >
-> Men der er en bagside. De store opgaver venter til i morgen. Bedre onboarding, en lederuddannelse og karriereveje, der får de dygtigste til at blive. Det er netop dem, der gør det nemmere, næste gang en leder vil forfremme, eller en ny lov kommer. Problemet er, at de ingen deadline har, og ingen ringer, når de bliver skubbet. Og i morgen er kalenderen fuld igen.
+> Men der er en bagside. De store opgaver venter til i morgen. Bedre onboarding, en lederuddannelse og karriereveje, så folk kan se deres næste skridt. Det er netop dem, der gør det nemmere, næste gang en leder vil forfremme, eller en ny lov kommer. Problemet er, at de ingen deadline har, og ingen ringer, når de bliver skubbet. Og i morgen er kalenderen fuld igen.
 >
 > Jeg har lært to ting. Det langsigtede skal have en fast plads i kalenderen, ligesom et møde med direktøren. Og lederne kan klare mere selv, når de har fået redskaberne til det.
 >
