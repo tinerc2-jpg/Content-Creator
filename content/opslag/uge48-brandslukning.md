@@ -7,9 +7,9 @@
 
 > Det akutte eller det langsigtede? ⚖️
 >
-> Min kalender har aldrig holdt længere end til kl. 9. Og jeg elsker det 😄
+> Min kalender har aldrig holdt længere end til kl. 10. Og jeg elsker det 😄
 >
-> En forfremmelse, der skulle planlægges. En medarbejder, der ville prøve noget nyt. En ny lov, hvor jeg skulle finde ud af, hvad den betød for os, og forklare lederne, hvad de skulle gøre anderledes fra mandag. Og en lederkandidat, der skulle testes inden frokost.
+> Om morgenen ringede en leder, der ville forfremme en af sine bedste. Bagefter kom en medarbejder, der ville prøve noget nyt. Så var der en ny lov, hvor jeg skulle finde ud af, hvad den betød for os, og forklare lederne, hvad de skulle gøre anderledes fra mandag. Og inden frokost skulle en lederkandidat testes.
 >
 > Det er det, jeg trives med. Tempoet og at ingen dage er ens. Det giver energi, og man kan se forskellen med det samme.
 >
