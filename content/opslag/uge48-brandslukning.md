@@ -9,7 +9,7 @@
 >
 > Min kalender har aldrig holdt længere end til kl. 9. Og jeg elsker det 😄
 >
-> En typisk formiddag i HR: En leder vil gerne forfremme en af sine bedste. En medarbejder vil prøve kræfter med et nyt område. En ny lov skal forstås og gøres til noget, lederne kan bruge. Og en kandidat til en lederstilling skal testes inden frokost.
+> En forfremmelse, der skulle planlægges. En medarbejder, der ville prøve noget nyt. En ny lov, hvor jeg skulle finde ud af, hvad den betød for os, og forklare lederne, hvad de skulle gøre anderledes fra mandag. Og en lederkandidat, der skulle testes inden frokost.
 >
 > Det er det, jeg trives med. Tempoet og at ingen dage er ens. Det giver energi, og man kan se forskellen med det samme.
 >
