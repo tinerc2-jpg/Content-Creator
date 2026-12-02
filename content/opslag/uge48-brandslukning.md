@@ -17,9 +17,11 @@
 >
 > Jeg har lært to ting. Det langsigtede skal i kalenderen med samme respekt som et møde med direktøren, og det bliver ikke flyttet for den første, der banker på. Og jo flere redskaber lederne får, jo mere kan de klare selv. Så bliver der tid til at bygge.
 >
-> Jeg elsker stadig de dage, hvor intet går som planlagt. Men det, jeg er mest stolt af, er det, jeg har bygget 💙
+> Jeg elsker stadig de dage, hvor intet går som planlagt. Men det, jeg er mest stolt af, er det, jeg har bygget. Og jeg glæder mig til at bygge igen i sæson 4 💙
 >
 > #hr #ledelse #hrstrategi
+
+**Første kommentar (fastgør):** Sæson 4 søger stadig et sted at blive optaget 🎬 Casting-opslaget finder du her: [LINK TIL UGE 47]
 
 ## Udkast 1
 
