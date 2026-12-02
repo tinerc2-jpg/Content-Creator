@@ -21,7 +21,7 @@
 >
 > #hr #ledelse #hrstrategi
 
-**Første kommentar (fastgør):** Sæson 4 søger stadig et sted at blive optaget 🎬 Casting-opslaget finder du her: [LINK TIL UGE 47]
+**Første kommentar (fastgør):** Sæson 4 søger stadig et sted at blive optaget 🎬 Casting-opslaget finder du her: https://lnkd.in/p/eBY4_AGn
 
 ## Udkast 1
 
