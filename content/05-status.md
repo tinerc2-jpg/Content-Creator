@@ -32,7 +32,7 @@
 | 45 | Agenten blev, da medarbejderen gik 🤖 (med grafik) | Postet 3/11, målt 10/11 (1.071 eksponeringer) |
 | 46 | Tre svar. Kun ét var rigtigt. ⚖️ (dilemma 2, ren tekst) | Postet 11/11 ([se opslaget](opslag/uge46-hr-kunde.md)). Målt 30/11: 6.749 eksponeringer, 75 % uden for netværket |
 | 47 | C5 – Mit eget jobopslag (A9 udskudt) | Postet ca. 19/11 ([se opslaget](opslag/uge47-mit-eget-jobopslag.md)), målt 30/11: 8.327 eksponeringer, 80 reaktioner, 31 profilvisninger |
-| 48 | Det akutte eller det langsigtede? ⚖️ (dilemma 3, ren tekst) | Endelig, postes onsdag 2/12 om morgenen ([se opslaget](opslag/uge48-brandslukning.md)) |
+| 48 | Det akutte eller det langsigtede? ⚖️ (dilemma 3, ren tekst) | Postet 2/12 ([se opslaget](opslag/uge48-brandslukning.md)). Måles 9/12 |
 
 Resten af planen står i [opslagsoversigten](01-opslagsoversigt.md).
 
@@ -54,6 +54,6 @@ Resten af planen står i [opslagsoversigten](01-opslagsoversigt.md).
 ## Påmindelser
 
 Påmindelserne er bundet til samtalen session_01ASyS4EA5bfukF5BsaQyC5h (flyttet 3/11). Starter du en ny samtale: opret dem igen der og slet de gamle.
-- Tal for uge 46: tirsdag 17/11 kl. 16 (dansk tid).
+- Tal for uge 48: onsdag 9/12 kl. 16 (dansk tid).
 - Månedlig HR-indsigt: den 1. kl. 8.55 (dansk tid).
 - Postedag-påmindelse: hver tirsdag kl. 7.15 (dansk tid).
